@@ -1,21 +1,25 @@
 Welcome to the JavaChessEngine wiki!
 
+This project was my attempt at building a chess engine from scratch, and it is most definitely not the most efficient. At its current state, it can analyse about 4,000 positions a second. At depth 4, it takes about 3-5 minutes to analyse around 2 million positions. For context, modern chess engines such as stockfish analyse about 4,000,000 positions a second.
+
+The board is represented in a Game class that stores the board as Piece[][]. It stores other information about the game such as En Passant, Castling Rights and Move Clocks. Having a 2D Piece array as the board definitely adds overhead for accessing, but it allowed me an easier representation for calculating positions. Methods such as bitboards or 0x88 representations are faster. The following breakdown how the array matches up with a typical chess board, where the rank numbers was aligned to the array indices.
 
 
 
 
-Typical Chess Board
-BLACK
-    [A8][B8][C8][D8][E8][F8][G8][H8]
-    [A7][B7][C7][D7][E7][F7][G7][H7]
-    [A6][B6][C6][D6][E6][F6][G6][H6]
-    [A5][B5][C5][D5][E5][F5][G5][H5]
-    [A4][B4][C4][D4][E4][F4][G4][H4]
-    [A3][B3][C3][D3][E3][F3][G3][H3]
-    [A2][B2][C2][D2][E2][F2][G2][H2]
-    [A1][B1][C1][D1][E1][F1][G1][H1]
-WHITE
 
+     Typical Chess Board
+     * Black
+     [A8][B8][C8][D8][E8][F8][G8][H8]
+     [A7][B7][C7][D7][E7][F7][G7][H7]
+     [A6][B6][C6][D6][E6][F6][G6][H6]
+     [A5][B5][C5][D5][E5][F5][G5][H5]
+     [A4][B4][C4][D4][E4][F4][G4][H4]
+     [A3][B3][C3][D3][E3][F3][G3][H3]
+     [A2][B2][C2][D2][E2][F2][G2][H2] 
+     [A1][B1][C1][D1][E1][F1][G1][H1]
+     * White
+     * 
 
      ARRAY REFERENCE TABLE
      * WHITE
