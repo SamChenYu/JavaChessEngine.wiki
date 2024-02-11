@@ -1,8 +1,8 @@
 Welcome to the JavaChessEngine wiki!
 
-This project was my attempt at building a chess engine from scratch, and it is definitely not the most efficient. At its current state, it can analyse about 4,000 positions a second. At depth 4, it takes about 3-5 minutes to analyse around 2 million positions. For context, modern chess engines such as stockfish analyse about 4,000,000 positions a second.
+This project was my attempt at building a chess engine from scratch, and it is definitely not the most efficient. At its current state, it can analyse about 4,000 positions a second. At depth 4, it takes about 3-5 minutes to analyse around 2 million positions.
 
-The board is represented in a Game class that stores the board as Piece[][]. It stores other information about the game such as En Passant, Castling Rights and Move Clocks. Having a 2D Piece array as the board adds overhead for accessing, but it allowed me an easier representation for calculating positions. Methods such as bitboards or 0x88 representations are faster. The following breakdown how the array matches up with a typical chess board, where the rank numbers was aligned to the array indices.
+The board is represented in a Game class that stores the board as Piece[][]. It stores other information about the game such as En Passant, Castling Rights and Move Clocks. Having a 2D Piece array as the board adds overhead for accessing, but it allowed me an easier representation for calculating positions. The following breakdown how the array matches up with a typical chess board, where the rank numbers was aligned to the array indices.
 
 
 
