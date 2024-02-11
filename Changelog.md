@@ -3,7 +3,7 @@ debugging and multi threading later
 Using transposition tables with hashamps
 
 ## 10/02/24
-Changed the minimax algorithm to add in top 2 and 3 moves, then changed the GUI to reflect this. I also refactored code and split the engine code into a MoveGenerator class, so that it divides up the code from 3000 lines to 1000 lines in the engine instead, which makes it a lot cleaner.
+Changed the minimax algorithm to add in top 2 and 3 moves, then changed the GUI to reflect this. I also refactored code and split the engine code into a MoveGenerator class, so that it divides up the code from 3000 lines to 1000 lines in the engine instead, which makes it a lot cleaner. I also added more interactivity, where the user can now play moves directly on the panel. This was implemented by 64 invisible JButtons - as opposed to hidden rectangles as I didn't want a thread constantly checking mouse clicks and coordinates.
 
 ## 04/02/24
 OK I realised that I had done something very wrong. I had a bug where the colors wouldn't swap properly. and when you reverted moves, all the black moves reverted to white in the minimax algorithm,. I fixed this and the performance is a lot faster now.
