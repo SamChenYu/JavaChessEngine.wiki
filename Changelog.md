@@ -5,6 +5,10 @@ Using transposition tables with hashamps
 ## 10/02/24
 Changed the minimax algorithm to add in top 2 and 3 moves, then changed the GUI to reflect this. I also refactored code and split the engine code into a MoveGenerator class, so that it divides up the code from 3000 lines to 1000 lines in the engine instead, which makes it a lot cleaner. I also added more interactivity, where the user can now play moves directly on the panel. This was implemented by 64 invisible JButtons - as opposed to hidden rectangles as I didn't want a thread constantly checking mouse clicks and coordinates.
 
+## 08/02/24
+Brushed up the GUI by implementing dependency injection between the enginepanel and engine such that all the data on the GUI can be updated.
+Fixed up so that the moves are playable on the screen. However, there are some issues. For some reason, black is generating their worst move. I fixed this because the black player was maximising for the white player.
+
 ## 04/02/24
 OK I realised that I had done something very wrong. I had a bug where the colors wouldn't swap properly. and when you reverted moves, all the black moves reverted to white in the minimax algorithm,. I fixed this and the performance is a lot faster now.
 Depth 4 from previous 256,123 states, 198 seconds to 206,605 states in 4.3 seconds!!
