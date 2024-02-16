@@ -2,7 +2,7 @@
 
 This project was my attempt at building a chess engine from scratch, and it is definitely not the most efficient. At its current state, it can analyse about 4,000 positions a second. At depth 4, it takes about 3-5 minutes to analyse around 2 million positions.
 
-The board is represented by a long[12] array that contains bitboards of each type (in progress). It stores other information about the game such as En Passant, Castling Rights and Move Clocks.
+The Game is represented with a long[12] board array that contains bitboards of each type (in progress). It also stores other information such as En Passant, Castling Rights and Move Clocks.
 The Piece 2D array representation was replaced by the bitboard representation for greater efficiency. It allowed for simple development but added overhead for accessing data.
 
 The following breakdown how the array matches up with a typical chess board, where the rank numbers was aligned to the array indices.
