@@ -10,7 +10,7 @@ The following breakdown how the array matches up with a typical chess board, whe
 
 ## long[] bitboard representation
 
-Each of the long indices represent the following:
+Each of the long indices represent the following:  
 w_pawn  
 w_knight  
 w_bishop  
