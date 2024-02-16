@@ -11,19 +11,18 @@ The following breakdown how the array matches up with a typical chess board, whe
 ## long[] bitboard representation
 
 Each of the long indices represent the following:
-w_pawn
-w_knight
-w_bishop
-w_rook
-w_queen
-w_king
-b_pawn
-b_knight
-b_bishop
-b_rook
-b_queen
-b_king 
-
+w_pawn  
+w_knight  
+w_bishop  
+w_rook  
+w_queen  
+w_king  
+b_pawn  
+b_knight  
+b_bishop  
+b_rook  
+b_queen  
+b_king   
 
      Typical Chess Board
      * Black
