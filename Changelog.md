@@ -2,6 +2,9 @@ Left off:
 debugging and multi threading later
 Using transposition tables with hashamps
 
+## 16/02/24
+Started looking at optimizing the entire program. I have created a separate branch on the repository where I'll store the old code containing the Piece[][] 2D array representation. I am now working on implementing bitboards, which should improve efficiency greatly. I will have to rework the entire engine as the accessing will be different. 
+
 ## 10/02/24
 Changed the minimax algorithm to add in top 2 and 3 moves, then changed the GUI to reflect this. I also refactored code and split the engine code into a MoveGenerator class, so that it divides up the code from 3000 lines to 1000 lines in the engine instead, which makes it a lot cleaner. I also added more interactivity, where the user can now play moves directly on the panel. This was implemented by 64 invisible JButtons - as opposed to hidden rectangles as I didn't want a thread constantly checking mouse clicks and coordinates.
 
