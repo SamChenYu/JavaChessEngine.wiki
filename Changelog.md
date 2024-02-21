@@ -2,6 +2,9 @@ Left off:
 debugging and multi threading later
 Using transposition tables with hashamps
 
+## 21/02/24
+I have updated the 2D piece representation... I realised I had a lot of inefficiencies that could have been solved with polymorphism. I created child classes of Piece for all piece types. I can also do this to create child class of Move too. The bitboard development had been paused for a bit. 
+
 ## 16/02/24
 Started looking at optimizing the entire program. I have created a separate branch on the repository where I'll store the old code containing the Piece[][] 2D array representation. I am now working on implementing bitboards, which should improve efficiency greatly. I will have to rework the entire engine as the accessing will be different. 
 
