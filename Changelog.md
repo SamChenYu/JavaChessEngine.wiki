@@ -2,6 +2,9 @@ Left off:
 debugging and multi threading later
 Using transposition tables with hashamps
 
+## 22/02/24
+Added more functionality so that depth can be adjusted in the GUI. I have also started refactoring and adding more polymorphism into the Move class and classifying each type of move into a separate child class.
+
 ## 21/02/24
 I have updated the 2D piece representation... I realised I had a lot of inefficiencies that could have been solved with polymorphism. I created child classes of Piece for all piece types. I can also do this to create child class of Move too. The bitboard development had been paused for a bit. 
 Ok uh so for some reason it DOES slow down searching by a bit. At depth 3 in a mid-game position with all pieces active, it searched 83712 games in an average (3 runs) of 48.16 seconds but the newer updated version performed at an average (3 runs) of 48.62 seconds. So a slight increase which is weird. I used the clone() method which actually might have caused these inefficiencies. Also I might create child classes of move for even more modular code. 
