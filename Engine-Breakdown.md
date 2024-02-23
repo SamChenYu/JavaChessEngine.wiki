@@ -1,11 +1,11 @@
 # This document is designed to breakdown the engine class.
 
 ![ChessUML](https://github.com/SamChenYu/JavaChessEngine/assets/150127006/75b7cbfd-f687-42c1-a236-e2ed806d01d6)
-
-Lightblue: chessengine package
-Green: GUI package
-Purple: Move package
-Orange: Game package
+  
+Lightblue: chessengine package  
+Green: GUI package  
+Purple: Move package  
+Orange: Game package  
 
 
 # Method Breakdown:
