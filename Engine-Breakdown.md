@@ -1,19 +1,11 @@
 # This document is designed to breakdown the engine class.
 
-## Move Objects
-**public Move(int startX, int startY, int endX, int endY, String moveType, String capturedPiece, int enPassantX, int enPassantY, String promotePieceTo)**
+![ChessUML](https://github.com/SamChenYu/JavaChessEngine/assets/150127006/75b7cbfd-f687-42c1-a236-e2ed806d01d6)
 
-Move objects are created to generate every legal move in the position. It stores all the information required to make a move, and then later to revert that move to return to the original position. Therefore, it has to store data 
-
-### Types Of Moves:
-* **Move** - Any piece that moves
-* **Moved_Twice** - For pawns moving twice on their first move to update the en passant square
-* **Capture** - Any piece capturing another piece
-* **En_Passant_Capture** - Capturing a pawn that moved twice on their on their en passant square
-* **Promote** - A pawn that promotes via moving
-* **Promote_Capture** - A pawn that promotes via capturing an enemy piece
-* **Castle_KingSide** - Either king castling king side
-* **Castle_QueenSide** - Either king castling queen side
+Lightblue: chessengine package
+Green: GUI package
+Purple: Move package
+Orange: Game package
 
 
 # Method Breakdown:
