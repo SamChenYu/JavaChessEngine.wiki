@@ -1,6 +1,6 @@
 # Welcome to the JavaChessEngine wiki!
 
-This project was my attempt at building a chess engine from scratch. At its current state, in the opening, it can compute 270,000 positions per second. In a complex midgame position, it will analyse about 11,000 positions per second.
+This project was my attempt at building a chess engine from scratch. At its current state, in the opening, it can compute 270,000 positions per second. In a complex midgame position, it will analyse about 11,000 positions per second. This is due to the fact that having more possible moves will create an exponential increase of positions needed to analyse.
 
 The Game is represented with a long[12] board array that contains bitboards of each type (in progress). It also stores other information such as En Passant, Castling Rights and Move Clocks.
 The Piece 2D array representation was replaced by the bitboard representation for greater efficiency. It allowed for simple development but added overhead for accessing data.
