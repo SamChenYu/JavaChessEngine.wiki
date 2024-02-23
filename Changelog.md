@@ -3,7 +3,9 @@ debugging and multi threading later
 Using transposition tables with hashamps
 
 ## 22/02/24
-Added more functionality so that depth can be adjusted in the GUI. I have also started refactoring and adding more polymorphism into the Move class and classifying each type of move into a separate child class. Now that I have fully integrated this, the engine class has considerably a lot less switch statements which accelerates the processing speed.
+Added more functionality so that depth can be adjusted in the GUI. I have also started refactoring and adding more polymorphism into the Move class and classifying each type of move into a separate child class. Now that I have fully integrated this, the engine class has considerably a lot less switch statements which accelerates the processing speed. I used a midgame FEN position to test the difference between the versions 3 times, where every piece was developed and had equal material. On average, the earlier version took an average of 11.4 minutes for 2,159,898 moves whilst the updated version took an average of 3.2 minutes for the same amount of moves. This is a very good increase in speed, and even faster in the opening / endgame.
+FEN used for testing: 
+r1b1k2r/pp2bppp/2n1p3/qBppPn2/P2P1B2/2P2N2/1P3PPP/RN1QR1K1 w kq - 0 1
 
 ## 21/02/24
 I have updated the 2D piece representation... I realised I had a lot of inefficiencies that could have been solved with polymorphism. I created child classes of Piece for all piece types. I can also do this to create child class of Move too. The bitboard development had been paused for a bit. 
