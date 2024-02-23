@@ -2,6 +2,9 @@ Left off:
 debugging and multi threading later
 Using transposition tables with hashamps
 
+## 23/02/24
+Completed the polymorphism push by moving the piece square tables into the individual piece classes.
+
 ## 22/02/24
 Added more functionality so that depth can be adjusted in the GUI. I have also started refactoring and adding more polymorphism into the Move class and classifying each type of move into a separate child class. Now that I have fully integrated this, the engine class has considerably a lot less switch statements which accelerates the processing speed. I used a midgame FEN position to test the difference between the versions 3 times, where every piece was developed and had equal material. On average, the earlier version took an average of 11.4 minutes for 2,159,898 moves whilst the updated version took an average of 3.2 minutes for the same amount of moves. This is a very good increase in speed, and even faster in the opening / endgame.
 FEN used for testing: 
