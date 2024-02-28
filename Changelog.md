@@ -2,6 +2,9 @@ Left off:
 debugging and multi threading later
 Using transposition tables with hashamps
 
+## 28/02/24
+Have been doing some research on bitboard move generation. Also I have completed further polymorphism by moving the isAttackingKing code to each individual piece. 
+
 ## 23/02/24
 Completed the polymorphism push by moving the piece square tables into the individual piece classes.
 
