@@ -5,6 +5,7 @@ Ok I have officially started working on the bitboard representation and it is a 
 
 I was initially confused because I can easily generate the movement bitboards, but extracting the move information based off of that is hard. Therefore, I am going to loop through each piece and generate its movement / attack bitboards, then I will encode that into an integer of the form: [Type: 3 bits] [Start Square: 6 bits] [End Square: 6 bits] [Additional Data: variable]. There is a lot of bitwise operations that I am still getting used to. I have managed to begin writing up updating moves for the knight with bitwise operations.
 
+I am still keeping some aspects of polymorphism within this new engine, however for the classes such as Piece and its children, they will all have static methods so there will be no instances of them because they are already included in the bitboards, but I will call their static methods to update so that the code is concise and not all under one class with tons of code.
 
 ## 28/02/24
 Have been doing some research on bitboard move generation. Also I have completed further polymorphism by moving the isAttackingKing code to each individual piece. 
