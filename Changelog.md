@@ -1,6 +1,10 @@
-Left off:
-debugging and multi threading later
-Using transposition tables with hashamps
+
+
+## 04/03/24
+Ok I have officially started working on the bitboard representation and it is a lot harder than I thought. There is a rabbit hole worth's of information about the move generation for bitboards. There are magic bitboards, lots of precomputing etc. 
+
+I was initially confused because I can easily generate the movement bitboards, but extracting the move information based off of that is hard. Therefore, I am going to loop through each piece and generate its movement / attack bitboards, then I will encode that into an integer of the form: [Type: 3 bits] [Start Square: 6 bits] [End Square: 6 bits] [Additional Data: variable]. There is a lot of bitwise operations that I am still getting used to. I have managed to begin writing up updating moves for the knight with bitwise operations.
+
 
 ## 28/02/24
 Have been doing some research on bitboard move generation. Also I have completed further polymorphism by moving the isAttackingKing code to each individual piece. 
